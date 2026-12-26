@@ -1,0 +1,120 @@
+{
+ "schemaVersion": 2,
+ "generatedAt": "2026-12-26T12:03:49+01:00",
+ "title": "Design System: tsdim.net",
+ "extensions": {
+  "colorMeta": {
+   "paper": {
+    "role": "neutral",
+    "displayName": "paper",
+    "canonical": "#ffffff"
+   },
+   "ink": {
+    "role": "neutral",
+    "displayName": "ink",
+    "canonical": "#15171a"
+   },
+   "ink-soft": {
+    "role": "neutral",
+    "displayName": "ink-soft",
+    "canonical": "#4d535b"
+   },
+   "name-rest": {
+    "role": "neutral",
+    "displayName": "name-rest",
+    "canonical": "#7d838b"
+   },
+   "field": {
+    "role": "primary",
+    "displayName": "field",
+    "canonical": "#2d3533"
+   },
+   "light": {
+    "role": "neutral",
+    "displayName": "light",
+    "canonical": "#e8eeec"
+   },
+   "light-soft": {
+    "role": "neutral",
+    "displayName": "light-soft",
+    "canonical": "#a9b7b3"
+   },
+   "pink": {
+    "role": "primary",
+    "displayName": "pink",
+    "canonical": "#f0909a"
+   }
+  },
+  "typographyMeta": {
+   "display": {
+    "displayName": "Display",
+    "purpose": "Greeting"
+   },
+   "headline": {
+    "displayName": "Headline",
+    "purpose": "Section links"
+   },
+   "title": {
+    "displayName": "Title",
+    "purpose": "Project titles"
+   },
+   "body": {
+    "displayName": "Body",
+    "purpose": "Descriptions"
+   },
+   "label": {
+    "displayName": "Label",
+    "purpose": "Technologies"
+   }
+  },
+  "shadows": [],
+  "motion": [],
+  "breakpoints": [
+   {
+    "name": "small",
+    "value": "480px"
+   },
+   {
+    "name": "stacked",
+    "value": "760px"
+   },
+   {
+    "name": "two-column",
+    "value": "1000px"
+   }
+  ]
+ },
+ "components": [
+  {
+   "name": "Section Link",
+   "kind": "link",
+   "description": "Large heading that leads to the full collection.",
+   "html": "<h2 class=\"ds-link\"><a href=\"#\">Photography <svg viewBox=\"0 0 24 24\"><path d=\"M6 18 18 6M8 6h10v10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/></svg></a></h2>",
+   "css": ".ds-link{background:#2d3533;padding:24px;font:600 48px/1.05 \"Schibsted Grotesk\",system-ui,sans-serif;letter-spacing:-.035em}.ds-link a{color:#e8eeec;text-decoration:none}.ds-link svg{width:.62em;height:.62em;color:#a9b7b3}.ds-link a:hover{color:#f0909a}"
+  }
+ ],
+ "narrative": {
+  "northStar": "",
+  "overview": "The page has two halves. White holds the introduction and the applications. Dark green holds photography, digital art and essays. The two never mix. Real screenshots, photographs and renders supply the colour.",
+  "keyCharacteristics": [],
+  "rules": [
+   {
+    "name": "The Two Halves Rule",
+    "body": "Applications sit on white, creative work on dark green. Never mix them.",
+    "section": "colors"
+   }
+  ],
+  "dos": [
+   "Do add projects and pictures in `_data/work.yml`, with their real pixel size.",
+   "Do keep every state change instant.",
+   "Do aim for a similar total width-to-height ratio in every gallery row, so rows are similar in height."
+  ],
+  "donts": [
+   "Don't mix creative work with applications.",
+   "Don't underline headings or links at rest.",
+   "Don't add filters, tag chips, cards or a text \"Source\" link.",
+   "Don't animate the greeting, logos or pictures.",
+   "Don't set the intro beside the name; it goes underneath."
+  ]
+ }
+}

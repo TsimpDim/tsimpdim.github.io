@@ -1,0 +1,133 @@
+# Homepage content. Images live in assets/img/work/ as <image>.webp.
+# width and height are the image's pixel size.
+
+featured:
+  - name: "JAM!"
+    url: https://jam-app.com
+    text: "AI powered platform that makes job hunting a breeze."
+    tech: "Django, Angular, MySQL, Clarity Design, AI"
+    repo: "https://github.com/tsimpdim/jam"
+    image: "jam"
+    alt: "JAM! home page with a dashboard of job applications"
+    width: 1600
+    height: 1000
+  - name: "Voby"
+    url: https://labs.voby.tsdim.net
+    text: "Smart vocabulary platform with AI-powered features."
+    tech: "Django, AI, Angular, AWS, MySQL, Material Design"
+    image: "voby"
+    alt: "Voby home page with greetings in twenty-two dialects"
+    width: 1600
+    height: 1000
+
+projects:
+  - name: "Map of Vienna"
+    url: https://mapofvienna.com
+    text: "Simple overview of all things around Vienna - costs, districts, landmarks, public transport."
+    tech: "AI, AWS, Static"
+    repo: "https://github.com/tsimpdim/mapofvienna"
+    image: "map-of-vienna"
+    alt: "Map of Vienna coloured by district"
+    width: 1120
+    height: 700
+  - name: "WILLFINDEN"
+    url: https://willfinden.tsdim.net
+    text: "Enhances willhaben.at with keyword-based result exclusion."
+    tech: "AI, AWS, Static, Web Extension"
+    repo: "https://github.com/tsimpdim/willfinden"
+    image: "willfinden"
+    alt: "WILLFINDEN home page showing the filter panel"
+    width: 1120
+    height: 700
+  - name: "Schedio"
+    url: https://schedio.tsdim.net
+    text: "Management platform for university research teams."
+    tech: "React, Django, PostgreSQL, BPMN, Ant Design"
+    image: "schedio"
+    alt: "Schedio dashboard with four procedures, their progress and a timeline of steps"
+    width: 1120
+    height: 700
+  - name: "ThreeR"
+    url: https://threer.tsdim.net
+    text: "Web-native URL/bookmark manager."
+    tech: "Flask, Jinja2, PostgreSQL"
+    repo: "https://github.com/tsimpdim/3RStore"
+    image: "threer"
+    alt: "ThreeR library with saved links, tags and notes"
+    width: 1120
+    height: 700
+
+# Each list is one row of the gallery.
+photography:
+  -
+    - name: "#906"
+      url: https://www.flickr.com/photos/189199421@N02/54598779431/
+      image: "photo-906"
+      alt: "Two hikers with backpacks in thick fog"
+      width: 1024
+      height: 683
+    - name: "#864"
+      url: https://www.flickr.com/photos/189199421@N02/53983518108/
+      image: "photo-864"
+      alt: "Two jets flying in formation with a smoke trail"
+      width: 1024
+      height: 683
+    - name: "#852"
+      url: https://www.flickr.com/photos/189199421@N02/53927021681/
+      image: "photo-852"
+      alt: "Red sunset over a dark plain"
+      width: 1024
+      height: 683
+  -
+    - name: "#719"
+      url: https://www.flickr.com/photos/189199421@N02/52803031407/
+      image: "photo-719"
+      alt: "Empty bench in snow and fog"
+      width: 1024
+      height: 683
+    - name: "#678"
+      url: https://www.flickr.com/photos/189199421@N02/52656024055/
+      image: "photo-678"
+      alt: "Plastic skull and a plush cat tied to a fence"
+      width: 1024
+      height: 768
+    - name: "#590"
+      url: https://www.flickr.com/photos/189199421@N02/52364678121/
+      image: "photo-590"
+      alt: "Fog over a forested hillside behind a flower meadow"
+      width: 1024
+      height: 683
+  -
+    - name: "#563"
+      url: https://www.flickr.com/photos/189199421@N02/52231829021/
+      image: "photo-563"
+      alt: "Rider throwing up an arm beside a mountain bike in mid-air"
+      width: 1023
+      height: 341
+    - name: "#848"
+      url: https://www.flickr.com/photos/189199421@N02/53926127707/
+      image: "photo-848"
+      alt: "Moon over mountains at dusk"
+      width: 1024
+      height: 683
+
+art:
+  -
+    - name: "Stellar Collision"
+      url: https://tsimpdim.wordpress.com/2020/03/12/stellar-collision/
+      image: "stellar-collision"
+      alt: "A crashed astronaut on grass below a huge pale planet"
+      width: 1280
+      height: 720
+    - name: "Building Star – Remastered"
+      url: https://tsimpdim.wordpress.com/2023/03/26/building-star-remastered/
+      image: "building-star"
+      alt: "Light beams bursting from an unfinished concrete building at night"
+      width: 1280
+      height: 720
+    - name: "Lighthouse – Remastered 2"
+      url: https://tsimpdim.wordpress.com/2023/05/20/lighthouse-remastered-2/
+      image: "lighthouse"
+      alt: "Lighthouse on a small island in the snow"
+      width: 1280
+      height: 720

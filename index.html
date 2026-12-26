@@ -1,245 +1,77 @@
 ---
 layout: base
 title: Tsimpitas Dimitris
+description: "Dimitris Tsimpitas, engineer and architect. Currently making it happen at Raiffeisen Bank International and crafting tools for language learners with Voby."
 ---
 
-<main class="container">
-  <div class="cursor"></div>
-  <div class="cursor-trail"></div>
-  <section class="hero">
-    <div class="hero-content">
-      <p class="greeting">
-        It's me, Dimi<span style="color: #474747">tris Tsimpitas</span>
-      </p>
-      <h1 class="role">Engineer & Architect</h1>
-      <p class="tagline">
-        Passion for elevating teams and solutions. Currently giving wings to Red
-        Bull and crafting tools for language learners with Voby.
-      </p>
-      <div class="links">
-        <a
-          href="https://github.com/{{ site.social-network-links.github }}"
-          class="link"
-          >GitHub</a
-        >
-        <a
-          href="https://linkedin.com/in/{{ site.social-network-links.linkedin }}"
-          class="link"
-          >LinkedIn</a
-        >
-        <a href="mailto:{{ site.social-network-links.email }}" class="link"
-          >Contact</a
-        >
-      </div>
-    </div>
+<header class="intro">
+  <h1><b>It's me, Dimi</b><span>tris Tsimpitas</span></h1>
+  <p class="role">Engineer &amp; Architect</p>
+  <p class="tagline">
+    Currently making it happen at Raiffeisen Bank International and crafting
+    tools for language learners with Voby. Previously gave wiiings at
+    Red Bull and supported green energy, among other things.
+  </p>
+  <nav class="links" aria-label="Contact and profiles">
+    <a href="https://github.com/{{ site.social-network-links.github }}">GitHub</a>
+    <a href="https://linkedin.com/in/{{ site.social-network-links.linkedin }}">LinkedIn</a>
+    <a href="mailto:{{ site.social-network-links.email }}">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="apps" aria-labelledby="apps-title">
+    <h2 id="apps-title" class="sr-only">Selected Work</h2>
+    <ul class="featured">
+      {% for item in site.data.work.featured %}
+      <li class="item">
+        <img src="{{ '/assets/img/work/' | append: item.image | append: '.webp' | relative_url }}" alt="{{ item.alt }}" width="{{ item.width }}" height="{{ item.height }}">
+        <div class="info">
+          <h3><a class="open" href="{{ item.url }}">{{ item.name }}</a></h3>
+          {% if item.repo %}<a class="repo" href="{{ item.repo }}" aria-label="{{ item.name }} on GitHub" title="{{ item.name }} on GitHub"><svg viewBox="0 0 16 16" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>{% endif %}
+          <p>{{ item.text }}</p>
+          <p class="tech">{{ item.tech }}</p>
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+    <ul class="more">
+      {% for item in site.data.work.projects %}
+      <li class="item">
+        <img src="{{ '/assets/img/work/' | append: item.image | append: '.webp' | relative_url }}" alt="{{ item.alt }}" width="{{ item.width }}" height="{{ item.height }}" loading="lazy">
+        <div class="info">
+          <h3><a class="open" href="{{ item.url }}">{{ item.name }}</a></h3>
+          {% if item.repo %}<a class="repo" href="{{ item.repo }}" aria-label="{{ item.name }} on GitHub" title="{{ item.name }} on GitHub"><svg viewBox="0 0 16 16" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>{% endif %}
+          <p>{{ item.text }}</p>
+          <p class="tech">{{ item.tech }}</p>
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
   </section>
 
-  <section class="projects">
-    <h2 class="section-label">Selected Work</h2>
-    <div class="project-grid">
-      <a href="https://jam-app.com" target="_blank" class="project-card">
-        <img src="assets/img/covers/jam_no_blur.jpg" alt="JAM!" />
-        <div class="project-info">
-          <h3>
-            JAM!
-            <span class="gh-link" data-url="https://github.com/tsimpdim/jam"
-              >↗</span
-            >
-          </h3>
-          <p>AI powered platform that makes job hunting a breeze.</p>
-          <div class="techs">
-            <span>Django</span><span>Angular</span><span>MySQL</span
-            ><span>Clarity Design</span><span>AI</span>
-          </div>
-        </div>
-      </a>
-      <a href="https://voby.tsdim.net" target="_blank" class="project-card">
-        <img src="assets/img/covers/voby_no_blur.jpg" alt="Voby" />
-        <div class="project-info">
-          <h3>
-            Voby
-            <span class="gh-link" data-url="https://github.com/tsimpdim/Voby"
-              >↗</span
-            >
-          </h3>
-          <p>Smart vocabulary platform with AI-powered features.</p>
-          <div class="techs">
-            <span>Django</span><span>AI</span><span>Angular</span
-            ><span>AWS</span><span>MySQL</span><span>Material Design</span>
-          </div>
-        </div>
-      </a>
-      <a
-        href="https://labs.voby.tsdim.net"
-        target="_blank"
-        class="project-card"
-      >
-        <img src="assets/img/covers/voby2_labs.png" alt="Voby Labs" />
-        <div class="project-info">
-          <h3>
-            Voby Labs
-            <span class="gh-link" data-url="https://github.com/tsimpdim/voby2"
-              >↗</span
-            >
-          </h3>
-          <p>
-            Testing ground for more linear localized learning experiences for
-            the German language.
-          </p>
-          <div class="techs">
-            <span>Django</span><span>AI</span><span>Angular</span
-            ><span>AWS</span><span>MySQL</span><span>Material Design</span>
-          </div>
-        </div>
-      </a>
-      <a href="https://schedio.tsdim.net" target="_blank" class="project-card">
-        <img src="assets/img/covers/schedio_no_blur.jpg" alt="Schedio" />
-        <div class="project-info">
-          <h3>Schedio 🔒</h3>
-          <p>Management platform for university research teams.</p>
-          <div class="techs">
-            <span>React</span><span>Django</span><span>PostgreSQL</span
-            ><span>BPMN</span><span>Ant Design</span>
-          </div>
-        </div>
-      </a>
-      <a href="https://threer.tsdim.net" target="_blank" class="project-card">
-        <img src="assets/img/covers/3r_no_blur_c.jpg" alt="ThreeR" />
-        <div class="project-info">
-          <h3>
-            ThreeR
-            <span class="gh-link" data-url="https://github.com/tsimpdim/3RStore"
-              >↗</span
-            >
-          </h3>
-          <p>Web-native URL/bookmark manager.</p>
-          <div class="techs">
-            <span>Flask</span><span>Jinja2</span><span>PostgreSQL</span>
-          </div>
-        </div>
-      </a>
-      <a href="https://mapofvienna.com" target="_blank" class="project-card">
-        <img src="assets/img/covers/mapofvienna.png" alt="Map of Vienna" />
-        <div class="project-info">
-          <h3>
-            Map of Vienna
-            <span
-              class="gh-link"
-              data-url="https://github.com/tsimpdim/mapofvienna"
-              >↗</span
-            >
-          </h3>
-          <p>
-            Simple overview of all things around Vienna - costs, districts,
-            landmarks, public transport.
-          </p>
-          <div class="techs">
-            <span>AI</span><span>AWS</span><span>Static</span>
-          </div>
-        </div>
-      </a>
-      <a
-        href="https://willfinden.tsdim.net"
-        target="_blank"
-        class="project-card"
-      >
-        <img
-          src="assets/img/willfinden.svg"
-          alt="WILLFINDEN"
-          style="background-color: #e0e6f0"
-        />
-        <div class="project-info">
-          <h3>
-            WILLFINDEN
-            <span
-              class="gh-link"
-              data-url="https://github.com/tsimpdim/willfinden"
-              >↗</span
-            >
-          </h3>
-          <p>Enhances willhaben.at with keyword-based result exclusion.</p>
-          <div class="techs">
-            <span>AI</span><span>AWS</span><span>Static</span
-            ><span>Web Extension</span>
-          </div>
-        </div>
-      </a>
-    </div>
-  </section>
-
-  <section class="creative">
-    <h2 class="section-label">Creative</h2>
-    <div class="creative-grid">
-      <a
-        href="https://www.flickr.com/photos/189199421@N02/"
-        target="_blank"
-        class="creative-card"
-      >
-        <img src="assets/img/covers/photos_blur.jpg" alt="Photography" />
-        <span>Photography</span>
-      </a>
-      <a
-        href="https://www.tsimpdim.wordpress.com"
-        target="_blank"
-        class="creative-card"
-      >
-        <img
-          src="assets/img/covers/3d_blur.jpg"
-          alt="Digital Art"
-          id="digital-art-img"
-        />
-        <span>Digital Art</span>
-      </a>
-    </div>
-  </section>
-
-  <section class="essays">
-    <h2 class="section-label">Essays</h2>
-    <div class="creative-grid">
-      <a
-        href="https://drive.google.com/file/d/1BrGwC0pHifTyhAsSfO360R8u4KLyv7aE/view?usp=sharing"
-        target="_blank"
-        class="creative-card"
-      >
-        <img
-          src="assets/img/covers/thechallengeofchange.png"
-          alt="The Challenge of Change"
-        />
-        <span>The Challenge of Change</span>
-      </a>
-    </div>
-  </section>
+  <div class="creative">
+    <section>
+      <h2><a href="https://www.flickr.com/photos/189199421@N02/">Photography<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></h2>
+      {% for row in site.data.work.photography %}
+      <ul class="row">
+        {% for item in row %}<li style="--r:calc({{ item.width }} / {{ item.height }})"><a href="{{ item.url }}" title="{{ item.name }}"><img src="{{ '/assets/img/work/' | append: item.image | append: '.webp' | relative_url }}" alt="{{ item.alt }}" width="{{ item.width }}" height="{{ item.height }}" loading="lazy"></a></li>
+        {% endfor %}
+      </ul>
+      {% endfor %}
+    </section>
+    <section>
+      <h2><a href="https://tsimpdim.wordpress.com">Digital Art<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></h2>
+      {% for row in site.data.work.art %}
+      <ul class="row">
+        {% for item in row %}<li style="--r:calc({{ item.width }} / {{ item.height }})"><a href="{{ item.url }}" title="{{ item.name }}"><img src="{{ '/assets/img/work/' | append: item.image | append: '.webp' | relative_url }}" alt="{{ item.alt }}" width="{{ item.width }}" height="{{ item.height }}" loading="lazy"></a></li>
+        {% endfor %}
+      </ul>
+      {% endfor %}
+    </section>
+    <section class="essays" id="essays" aria-labelledby="essays-title">
+      <h2 id="essays-title">Essays</h2>
+      <a class="essay" href="https://drive.google.com/file/d/1BrGwC0pHifTyhAsSfO360R8u4KLyv7aE/view?usp=sharing"><img src="{{ '/assets/img/work/challenge-of-change.webp' | relative_url }}" alt="" width="768" height="768" loading="lazy"><span>The Challenge of Change</span></a>
+    </section>
+  </div>
 </main>
-
-<script>
-  const cursor = document.querySelector(".cursor");
-  const trail = document.querySelector(".cursor-trail");
-  let mouseX = 0,
-    mouseY = 0;
-  let trailX = 0,
-    trailY = 0;
-
-  document.addEventListener("mousemove", (e) => {
-    mouseX = e.clientX;
-    mouseY = e.clientY;
-    cursor.style.left = mouseX + "px";
-    cursor.style.top = mouseY + "px";
-  });
-
-  function animate() {
-    trailX += (mouseX - trailX) * 0.15;
-    trailY += (mouseY - trailY) * 0.15;
-    trail.style.left = trailX + "px";
-    trail.style.top = trailY + "px";
-    requestAnimationFrame(animate);
-  }
-  animate();
-
-  document.querySelectorAll(".gh-link").forEach((link) => {
-    link.addEventListener("click", (e) => {
-      e.preventDefault();
-      e.stopPropagation();
-      window.open(link.dataset.url, "_blank");
-    });
-  });
-</script>
