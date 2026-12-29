@@ -51,7 +51,7 @@ The page has two halves. White holds the introduction and the applications. Dark
 Schibsted Grotesk throughout, self-hosted as one variable font. In the greeting, "It's me, Dimi" is black at weight 800 and the rest of the name is grey at weight 400.
 
 ## Layout
-Content is at most 1600px wide; backgrounds run full width. JAM! and Voby share the first row, the other projects sit four across below. Creative sections stack, each a large heading above full-width rows of uncropped pictures. Projects go to two columns below 1000px; the first row stacks below 760px.
+Content is at most 1600px wide; backgrounds run full width. JAM!, Voby and Bask share the first row, the other projects sit four across below. Creative sections stack, each a large heading above full-width rows of uncropped pictures. Projects go to two columns below 1000px; the first row stacks below 760px.
 
 ## Elevation & Depth
 Flat. Screenshots have a hairline edge so white pages show on white.

@@ -19,6 +19,14 @@ featured:
     alt: "Voby home page with greetings in twenty-two dialects"
     width: 1600
     height: 1000
+  - name: "Bask"
+    url: https://bask.tsdim.net
+    text: "Simple platform to maximize gain from days off and discover vacation destinations"
+    tech: "Flask, PostgreSQL, Docker"
+    image: "bask"
+    alt: "Bask home page with a calendar turning 4 days off into 10 days away"
+    width: 1600
+    height: 1000
 
 projects:
   - name: "Map of Vienna"

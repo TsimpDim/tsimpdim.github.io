@@ -18,7 +18,7 @@ One person's software products, photography, 3D art and essay writing shown as o
 ## Capabilities and Constraints
 - Jekyll static site on GitHub Pages (www.tsdim.net). Single homepage plus a 404 page.
 - Engineering and creative work carry equal weight.
-- JAM! and Voby are the featured projects. Schedio, ThreeR, Map of Vienna and WILLFINDEN are secondary.
+- JAM!, Voby and Bask are the featured projects. Schedio, ThreeR, Map of Vienna and WILLFINDEN are secondary.
 - "Voby" on the site is the app currently called Voby Labs (labs.voby.tsdim.net). It will be renamed Voby and the old Voby will be retired. Its repository is not public, so it has no source link.
 - The older blog posts in `_posts/` stay published but deliberately unlinked and unstyled.
 
